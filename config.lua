@@ -495,7 +495,7 @@ hl.config({
     cursor = {                                  -- https://wiki.hypr.land/Configuring/Basics/Variables/#cursor
         invisible = false,                      -- don’t render cursors
         sync_gsettings_theme = true,            -- sync xcursor theme with gsettings, it applies cursor-theme and cursor-size on theme load to gsettings making most CSD gtk based clients use same xcursor theme and size.
-        no_hardware_cursors = 2,                -- disables hardware cursors. 0 - use hw cursors if possible, 1 - don’t use hw cursors, 2 - auto (disable when tearing)
+        no_hardware_cursors = 1,                -- disables hardware cursors. 0 - use hw cursors if possible, 1 - don’t use hw cursors, 2 - auto (disable when tearing)
         no_break_fs_vrr = 2,                    -- disables scheduling new frames on cursor movement for fullscreen apps with VRR enabled to avoid framerate spikes (may require no_hardware_cursors = true) 0 - off, 1 - on, 2 - auto (on with content type ‘game’)
         min_refresh_rate = 24,                  -- minimum refresh rate for cursor movement when no_break_fs_vrr is active. Set to minimum supported refresh rate or higher
         hotspot_padding = 0,                    -- the padding, in logical px, between screen edges and the cursor
