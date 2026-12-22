@@ -57,7 +57,7 @@ hl.bind(mainMod .. " + E", function() -- Toggle the file manager special workspa
                 if not hl.get_active_special_workspace() then
                     hl.dispatch(hl.dsp.workspace.toggle_special("special"))
                 end
-                break
+                return
             end
         end
         hl.exec_cmd(FileManager)
