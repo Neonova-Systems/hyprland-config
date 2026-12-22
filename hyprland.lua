@@ -14,7 +14,7 @@ require("on_event_and_autostart")
 require("config")
 
 -- Global Variables
-FileManager = "nautilus"
+FileManager = "pcmanfm"
 Terminal = "kitty"
 Menu = "hyprland-run"
 Launcher = "vicinae"

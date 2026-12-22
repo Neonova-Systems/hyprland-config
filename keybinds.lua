@@ -43,11 +43,10 @@ hl.bind(mainMod .. " + E", function() -- Toggle the file manager special workspa
     end
 
     -- When kitty is focused, open the file manager at kitty's cwd.
-    -- Nautilus is a GApplication single-instance: passing a path activates
-    -- the existing instance and opens it there (tab or current window)
-    -- rather than spawning a new window, so the "already open" branch is
-    -- handled for free. The cwd lookup runs in an async script (it queries
-    -- kitty's control socket, which would block the compositor inline).
+    -- pcmanfm is single-instance: passing a path opens it in the existing
+    -- instance rather than spawning a new window, so the "already open"
+    -- branch is handled for free. The cwd lookup runs in an async script (it
+    -- queries kitty's control socket, which would block the compositor inline).
     if active and active.class == "kitty" then
         hl.exec_cmd("~/.config/hypr/scripts/fm-at-kitty-cwd " .. FileManager)
     else

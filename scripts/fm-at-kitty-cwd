@@ -7,12 +7,12 @@
 # per-instance control socket (kitty.conf: listen_on unix:@kitty-{kitty_pid}),
 # which hyprland reports as the window pid — no socket discovery, no hang.
 #
-# Nautilus is a GApplication single-instance: activating it with a path opens
-# the path in the running instance instead of a second window, so one spawn
-# command covers both "already open" and fresh start.
+# pcmanfm is single-instance: launching it with a path while already running
+# opens the path in the existing instance instead of a second window, so one
+# spawn command covers both "already open" and fresh start.
 set -u
 
-FM="${1:-nautilus}"
+FM="${1:-pcmanfm}"
 
 active=$(hyprctl activewindow -j 2>/dev/null)
 [[ -n "$active" ]] || exec "$FM"
